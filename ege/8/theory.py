@@ -10,3 +10,12 @@ for i in product('123', repeat=3):
 for pos,i in enumerate(product('123',repeat=3),start=1):
     i=''.join(i)
     print(pos,i)
+
+from itertools import *
+k=0
+for i in set(permutations('ВОРОТА',r=6)):
+    s=''.join(i)
+    s=s.replace('О','*').replace('А','*')
+    if '**' not in s:
+        k+=1
+print(k)
